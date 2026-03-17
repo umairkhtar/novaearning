@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Nova Earning App</title>
+</head>
+<body>
+
+<h2>💰 Nova Earning App</h2>
+
+<p>Balance: <span id="coins">0</span> Coins</p>
+
+<button onclick="earn()">Earn 10 Coins</button>
+
+<script>
+let coins = 0;
+
+function earn() {
+  coins += 10;
+  document.getElementById("coins").innerText = coins;
+}
+</script>
+
+</body>
+</html>
